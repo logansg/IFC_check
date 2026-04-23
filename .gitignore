@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+
+implementation_report.aux
+implementation_report.log
+implementation_report.out
+implementation_report.pdf
+implementation_report.tex

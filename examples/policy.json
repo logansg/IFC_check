@@ -1,0 +1,16 @@
+{
+  "labels": ["Public", "Internal", "Secret"],
+  "bottom": "Public",
+  "top": "Secret",
+  "order": [
+    ["Public", "Internal"],
+    ["Internal", "Secret"]
+  ],
+  "declassify_rules": [
+    {
+      "reason": "password_check",
+      "from_at_most": "Secret",
+      "to": "Public"
+    }
+  ]
+}
